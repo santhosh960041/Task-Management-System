@@ -99,7 +99,7 @@ export const updateTask = async (req, res) => {
 // Delete a task by ID
 export const deleteTask = async (req, res) => {
   try {
-    const deleted = await Task.findOneAndDelete({ _id: req.params.id, owner: req.user._id });
+    const deleted = await Task.findOneAndDelete({ _id: req.params.id});
 
     if (!deleted) {
       return res.status(404).json({ success: false, message: "Task not found or access denied" });
