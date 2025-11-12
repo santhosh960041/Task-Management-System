@@ -195,6 +195,9 @@ export async function updatePassword(req, res) {
     console.error(err);
     res.status(500).json({ success: false, message: "Server error" });
   }
+
+// Testing purpose
+
 }
 
 
